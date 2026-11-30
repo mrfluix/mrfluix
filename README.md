@@ -82,7 +82,8 @@ btw i dont ship DaD!Thomflux SPECIFICALLY because it feels ?? wrong? idk theyre 
 </details>
 
  </details>
- 
+
+[@Knox-Event's](https://github.com/knox-event) mr flux <br>
 [prns.cc](https://pronouns.cc/@cappytain) [strawpage](https://theconspiracy.straw.page/) [atabook](https://hostel.atabook.org/) <br>
 
 <div align = center> 
