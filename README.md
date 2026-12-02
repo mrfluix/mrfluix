@@ -105,6 +105,7 @@ $\textsf{{\color{#96747e} ㅤㅤ   ㅤㅤ  ㅤㅤ    ㅤㅤ    ㅤㅤ    ㅤㅤ 
 
 searching for my daughter whose infected and i gave her a "cure" coming from a totally qualified doctor and she got worse so now i gotta slime out the doctor and find my daughter and hten my whole family tears apart and then in the middle of it i leave therefore making the fallout worse, wdyd in this situation <br>
 
+nominate me as decayed & decrepit fluixon :> pretty please w/ a cherry ontop... <br>
 
 <details>
   <summary> 
